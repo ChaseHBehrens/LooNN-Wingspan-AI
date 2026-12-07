@@ -58,7 +58,7 @@ Decisions are made by simply enumerating all possible options and picking the on
 The player state is converted to a vector input containing all relevant information normalized to a range between 0 and 1. 
 The player hand is input using an attention block that is then fed to the rest of the network. 
 
-Claude Opus 5.5 was used to generate code in X areas of the project
+Claude Opus 5.5 was used to generate code in 3 areas of the project
 - All user interface code
 - Implementation of my plan for the neural network
 - Network training scripts
